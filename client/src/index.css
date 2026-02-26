@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bank-accent: #2d3a7f;
+  --color-bank-main: #2c3854;
+}
+
+.input-style { @apply w-full p-3 border border-gray-200 rounded-xl outline-none focus:ring-2 focus:ring-[#2d3a7f] transition-all; }
+@keyframes shimmer {
+  0% { left: -100%; }
+  100% { left: 100%; }
+}
+
+@keyframes pulse-slow {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+}
+
+.animate-shimmer {
+  animation: shimmer 3s infinite;
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 4s infinite ease-in-out;
+}
